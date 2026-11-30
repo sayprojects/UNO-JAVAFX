@@ -1,0 +1,330 @@
+- c: 	org.fulib.classmodel.ClassModel
+  classes: 	scoreboardPlayer 	scoreboard 	card 	player 	game
+  defaultCollectionType: 	c1
+  defaultPropertyStyle: 	Bean
+  defaultRoleType: 	"java.util.ArrayList<%s>"
+  mainJavaDir: 	"src/main/java"
+  packageName: 	de.uniks.pmst25.project.model
+  packageSrcFolder: 	"src/main/java/de/uniks/pmst25/project/model"
+
+- scoreboardPlayer: 	org.fulib.classmodel.Clazz
+  attributes: 	scoreboardPlayer_name 	scoreboardPlayer_wins 	scoreboardPlayer_losses
+  model: 	c
+  modified: 	false
+  name: 	ScoreboardPlayer
+  propertyStyle: 	Bean
+  roles: 	scoreboardPlayer_Scoreboard_players
+
+- scoreboard: 	org.fulib.classmodel.Clazz
+  model: 	c
+  modified: 	false
+  name: 	Scoreboard
+  propertyStyle: 	Bean
+  roles: 	scoreboard_players 	scoreboard_Game_scoreboard
+
+- card: 	org.fulib.classmodel.Clazz
+  attributes: 	card_type 	card_color 	card_value
+  model: 	c
+  modified: 	false
+  name: 	Card
+  propertyStyle: 	Bean
+  roles: 	card_owner
+
+- player: 	org.fulib.classmodel.Clazz
+  attributes: 	player_name 	player_isHuman
+  model: 	c
+  modified: 	false
+  name: 	Player
+  propertyStyle: 	Bean
+  roles: 	player_cards 	player_game 	player_Game_currentPlayer 	player_previousPlayer 	player_nextPlayer
+
+- game: 	org.fulib.classmodel.Clazz
+  attributes: 	game_name 	game_gameState 	game_clockwise 	game_currentColor 	game_currentNumber 	game_winner 	game_drawPile 	game_discardPile
+  model: 	c
+  modified: 	false
+  name: 	Game
+  propertyStyle: 	Bean
+  roles: 	game_players 	game_currentPlayer 	game_scoreboard
+
+- c1: 	org.fulib.classmodel.CollectionType
+  implClass: 	class java.util.ArrayList
+  implTemplate: 	"java.util.ArrayList<%s>"
+  itf: 	org.fulib.classmodel.CollectionInterface.List
+  qualifiedImplName: 	java.util.ArrayList
+  simpleImplName: 	ArrayList
+
+- scoreboardPlayer_name: 	org.fulib.classmodel.Attribute
+  clazz: 	scoreboardPlayer
+  id: 	ScoreboardPlayer_name
+  modified: 	false
+  name: 	name
+  propertyStyle: 	Bean
+  type: 	String
+  typeSignature: 	String
+
+- scoreboardPlayer_wins: 	org.fulib.classmodel.Attribute
+  clazz: 	scoreboardPlayer
+  id: 	ScoreboardPlayer_wins
+  modified: 	false
+  name: 	wins
+  propertyStyle: 	Bean
+  type: 	int
+  typeSignature: 	int
+
+- scoreboardPlayer_losses: 	org.fulib.classmodel.Attribute
+  clazz: 	scoreboardPlayer
+  id: 	ScoreboardPlayer_losses
+  modified: 	false
+  name: 	losses
+  propertyStyle: 	Bean
+  type: 	int
+  typeSignature: 	int
+
+- scoreboardPlayer_Scoreboard_players: 	org.fulib.classmodel.AssocRole
+  aggregation: 	false
+  cardinality: 	0
+  clazz: 	scoreboardPlayer
+  collectionType: 	c1
+  id: 	ScoreboardPlayer_Scoreboard_players
+  modified: 	false
+  other: 	scoreboard_players
+  propertyStyle: 	Bean
+  roleType: 	"java.util.ArrayList<%s>"
+
+- scoreboard_players: 	org.fulib.classmodel.AssocRole
+  aggregation: 	false
+  cardinality: 	42
+  clazz: 	scoreboard
+  collectionType: 	c1
+  id: 	Scoreboard_players
+  modified: 	false
+  name: 	players
+  other: 	scoreboardPlayer_Scoreboard_players
+  propertyStyle: 	Bean
+  roleType: 	"java.util.ArrayList<%s>"
+
+- scoreboard_Game_scoreboard: 	org.fulib.classmodel.AssocRole
+  aggregation: 	false
+  cardinality: 	0
+  clazz: 	scoreboard
+  collectionType: 	c1
+  id: 	Scoreboard_Game_scoreboard
+  modified: 	false
+  other: 	game_scoreboard
+  propertyStyle: 	Bean
+  roleType: 	"java.util.ArrayList<%s>"
+
+- card_type: 	org.fulib.classmodel.Attribute
+  clazz: 	card
+  id: 	Card_type
+  modified: 	false
+  name: 	type
+  propertyStyle: 	Bean
+  type: 	String
+  typeSignature: 	String
+
+- card_color: 	org.fulib.classmodel.Attribute
+  clazz: 	card
+  id: 	Card_color
+  modified: 	false
+  name: 	color
+  propertyStyle: 	Bean
+  type: 	String
+  typeSignature: 	String
+
+- card_value: 	org.fulib.classmodel.Attribute
+  clazz: 	card
+  id: 	Card_value
+  modified: 	false
+  name: 	value
+  propertyStyle: 	Bean
+  type: 	int
+  typeSignature: 	int
+
+- card_owner: 	org.fulib.classmodel.AssocRole
+  aggregation: 	false
+  cardinality: 	1
+  clazz: 	card
+  id: 	Card_owner
+  modified: 	false
+  name: 	owner
+  other: 	player_cards
+  propertyStyle: 	Bean
+
+- player_name: 	org.fulib.classmodel.Attribute
+  clazz: 	player
+  id: 	Player_name
+  modified: 	false
+  name: 	name
+  propertyStyle: 	Bean
+  type: 	String
+  typeSignature: 	String
+
+- player_isHuman: 	org.fulib.classmodel.Attribute
+  clazz: 	player
+  id: 	Player_isHuman
+  modified: 	false
+  name: 	isHuman
+  propertyStyle: 	Bean
+  type: 	boolean
+  typeSignature: 	boolean
+
+- player_cards: 	org.fulib.classmodel.AssocRole
+  aggregation: 	false
+  cardinality: 	42
+  clazz: 	player
+  collectionType: 	c1
+  id: 	Player_cards
+  modified: 	false
+  name: 	cards
+  other: 	card_owner
+  propertyStyle: 	Bean
+  roleType: 	"java.util.ArrayList<%s>"
+
+- player_game: 	org.fulib.classmodel.AssocRole
+  aggregation: 	false
+  cardinality: 	1
+  clazz: 	player
+  id: 	Player_game
+  modified: 	false
+  name: 	game
+  other: 	game_players
+  propertyStyle: 	Bean
+
+- player_Game_currentPlayer: 	org.fulib.classmodel.AssocRole
+  aggregation: 	false
+  cardinality: 	0
+  clazz: 	player
+  collectionType: 	c1
+  id: 	Player_Game_currentPlayer
+  modified: 	false
+  other: 	game_currentPlayer
+  propertyStyle: 	Bean
+  roleType: 	"java.util.ArrayList<%s>"
+
+- player_previousPlayer: 	org.fulib.classmodel.AssocRole
+  aggregation: 	false
+  cardinality: 	1
+  clazz: 	player
+  id: 	Player_previousPlayer
+  modified: 	false
+  name: 	previousPlayer
+  other: 	player_nextPlayer
+  propertyStyle: 	Bean
+
+- player_nextPlayer: 	org.fulib.classmodel.AssocRole
+  aggregation: 	false
+  cardinality: 	1
+  clazz: 	player
+  id: 	Player_nextPlayer
+  modified: 	false
+  name: 	nextPlayer
+  other: 	player_previousPlayer
+  propertyStyle: 	Bean
+
+- game_name: 	org.fulib.classmodel.Attribute
+  clazz: 	game
+  id: 	Game_name
+  modified: 	false
+  name: 	name
+  propertyStyle: 	Bean
+  type: 	String
+  typeSignature: 	String
+
+- game_gameState: 	org.fulib.classmodel.Attribute
+  clazz: 	game
+  id: 	Game_gameState
+  modified: 	false
+  name: 	gameState
+  propertyStyle: 	Bean
+  type: 	String
+  typeSignature: 	String
+
+- game_clockwise: 	org.fulib.classmodel.Attribute
+  clazz: 	game
+  id: 	Game_clockwise
+  modified: 	false
+  name: 	clockwise
+  propertyStyle: 	Bean
+  type: 	boolean
+  typeSignature: 	boolean
+
+- game_currentColor: 	org.fulib.classmodel.Attribute
+  clazz: 	game
+  id: 	Game_currentColor
+  modified: 	false
+  name: 	currentColor
+  propertyStyle: 	Bean
+  type: 	String
+  typeSignature: 	String
+
+- game_currentNumber: 	org.fulib.classmodel.Attribute
+  clazz: 	game
+  id: 	Game_currentNumber
+  modified: 	false
+  name: 	currentNumber
+  propertyStyle: 	Bean
+  type: 	int
+  typeSignature: 	int
+
+- game_winner: 	org.fulib.classmodel.Attribute
+  clazz: 	game
+  id: 	Game_winner
+  modified: 	false
+  name: 	winner
+  propertyStyle: 	Bean
+  type: 	Player
+  typeSignature: 	Player
+
+- game_drawPile: 	org.fulib.classmodel.Attribute
+  clazz: 	game
+  collectionType: 	c1
+  id: 	Game_drawPile
+  modified: 	false
+  name: 	drawPile
+  propertyStyle: 	Bean
+  type: 	Card
+  typeSignature: 	Card
+
+- game_discardPile: 	org.fulib.classmodel.Attribute
+  clazz: 	game
+  collectionType: 	c1
+  id: 	Game_discardPile
+  modified: 	false
+  name: 	discardPile
+  propertyStyle: 	Bean
+  type: 	Card
+  typeSignature: 	Card
+
+- game_players: 	org.fulib.classmodel.AssocRole
+  aggregation: 	false
+  cardinality: 	42
+  clazz: 	game
+  collectionType: 	c1
+  id: 	Game_players
+  modified: 	false
+  name: 	players
+  other: 	player_game
+  propertyStyle: 	Bean
+  roleType: 	"java.util.ArrayList<%s>"
+
+- game_currentPlayer: 	org.fulib.classmodel.AssocRole
+  aggregation: 	false
+  cardinality: 	1
+  clazz: 	game
+  id: 	Game_currentPlayer
+  modified: 	false
+  name: 	currentPlayer
+  other: 	player_Game_currentPlayer
+  propertyStyle: 	Bean
+
+- game_scoreboard: 	org.fulib.classmodel.AssocRole
+  aggregation: 	false
+  cardinality: 	1
+  clazz: 	game
+  id: 	Game_scoreboard
+  modified: 	false
+  name: 	scoreboard
+  other: 	scoreboard_Game_scoreboard
+  propertyStyle: 	Bean
+

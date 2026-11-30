@@ -1,0 +1,45 @@
+# IntelliJ
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# Eclipse
+.settings/
+.project
+.classpath
+
+# Gradle
+.gradle/
+build/
+
+# Java
+out/
+bin/
+hs_err_pid*
+
+# lokale Dateien
+local.properties
+
+# temporäre Dateien
+temp/
+tmp/
+
+# Laufzeitdaten
+data/
+
+# Fulib
+src/*/java/**/classDiagram.png
+src/*/java/**/classDiagram.svg
+src/*/scenarios/**/*.html
+src/*/scenarios/**/*.png
+src/*/scenarios/**/*.svg
+src/*/scenarios/**/*.txt
+src/*/scenarios/**/*.yaml
+
+# Betriebssystem
+.DS_Store
+Thumbs.db
+
+

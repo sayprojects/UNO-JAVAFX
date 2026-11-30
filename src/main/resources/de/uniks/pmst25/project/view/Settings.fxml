@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Text?>
+
+<StackPane fx:id="settingsRoot"
+           maxHeight="Infinity"
+           maxWidth="Infinity"
+           pickOnBounds="true"
+           styleClass="settings-overlay"
+           visible="false"
+           xmlns="http://javafx.com/javafx/21"
+           xmlns:fx="http://javafx.com/fxml/1"
+           fx:controller="de.uniks.pmst25.project.controller.SettingsController">
+
+    <children>
+        <VBox alignment="CENTER"
+              maxWidth="620.0"
+              prefWidth="620.0"
+              spacing="24.0"
+              styleClass="settings-panel">
+
+            <padding>
+                <Insets top="34.0"
+                        right="38.0"
+                        bottom="34.0"
+                        left="38.0"/>
+            </padding>
+
+            <children>
+                <Text fx:id="settingsTitleText"
+                      styleClass="settings-title"/>
+
+                <Separator styleClass="settings-separator"/>
+
+                <HBox alignment="CENTER_LEFT"
+                      spacing="20.0"
+                      styleClass="settings-row">
+
+                    <children>
+                        <Text fx:id="themeLabelText"
+                              styleClass="settings-label"/>
+
+                        <Region HBox.hgrow="ALWAYS"/>
+
+                        <HBox alignment="CENTER_RIGHT"
+                              spacing="10.0">
+
+                            <children>
+                                <Button fx:id="lightModeButton"
+                                        minWidth="110.0"
+                                        mnemonicParsing="false"
+                                        styleClass="settings-option-button"/>
+
+                                <Button fx:id="darkModeButton"
+                                        minWidth="110.0"
+                                        mnemonicParsing="false"
+                                        styleClass="settings-option-button"/>
+                            </children>
+                        </HBox>
+                    </children>
+                </HBox>
+
+                <Separator styleClass="settings-separator"/>
+
+                <HBox alignment="CENTER_LEFT"
+                      spacing="20.0"
+                      styleClass="settings-row">
+
+                    <children>
+                        <Text fx:id="gameModeLabelText"
+                              styleClass="settings-label"/>
+
+                        <Region HBox.hgrow="ALWAYS"/>
+
+                        <HBox alignment="CENTER_RIGHT"
+                              spacing="10.0">
+
+                            <children>
+                                <Button fx:id="singleplayerButton"
+                                        minWidth="140.0"
+                                        mnemonicParsing="false"
+                                        styleClass="settings-option-button"/>
+
+                                <Button fx:id="multiplayerButton"
+                                        minWidth="140.0"
+                                        mnemonicParsing="false"
+                                        styleClass="settings-option-button"/>
+                            </children>
+                        </HBox>
+                    </children>
+                </HBox>
+
+                <Separator styleClass="settings-separator"/>
+
+                <HBox alignment="CENTER_LEFT"
+                      spacing="20.0"
+                      styleClass="settings-row">
+
+                    <children>
+                        <Text fx:id="languageLabelText"
+                              styleClass="settings-label"/>
+
+                        <Region HBox.hgrow="ALWAYS"/>
+
+                        <Button fx:id="languageButton"
+                                minWidth="140.0"
+                                mnemonicParsing="false"
+                                styleClass="settings-option-button"/>
+                    </children>
+                </HBox>
+
+                <Separator styleClass="settings-separator"/>
+
+                <Button fx:id="closeSettingsButton"
+                        minWidth="180.0"
+                        mnemonicParsing="false"
+                        styleClass="primary-button"/>
+            </children>
+        </VBox>
+    </children>
+</StackPane>

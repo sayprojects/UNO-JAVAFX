@@ -1,0 +1,74 @@
+1. Scenario = Player Wins
+
+Start:
+Mirko plays a round Uno with 3 Bots.
+It is Mirko's turn.
+Mirko has only one card left: a green 2.
+The bots have the following cards:
+Bot 1: 3 Cards: red 3, blue 2, green 4
+Bot 2: 2 Cards: green 3, green 6
+Bot 3: 6 cards: blue 7, blue 7, green 3, red 2, red 4, yellow 8
+The top card on the discard pile is a green 7.
+
+Action:
+Mirko places the green 2 on the discard pile.
+
+Result:
+Mirko has no cards left and wins the game.
+The game ends.
+The bots still have the following cards:
+Bot 1: 3 Cards: red 3, blue 2, green 4
+Bot 2: 2 Cards: green 3, green 6
+Bot 3: 6 cards: blue 7, blue 7, green 3, red 2, red 4, yellow 8
+The result screen is shown with the winner and the number of cards each remaining player has.
+
+
+2. Scenario = Playing Wild Card
+
+Start:
+Luisa plays Uno with 3 bots.
+It is Luisa's turn.
+The discard pile shows a yellow 4.
+Luisa has no yellow cards and no card with number 4, but has a wild card.
+Her Cards are: blue 5, green 3 and a Wildcard.
+The bots still have the following cards:
+Bot 1: 1 Card: blue 2
+Bot 2: 1 Card: green 3
+Bot 3: 1 Card: blue 7
+
+Action:
+Luisa plays the wild card and chooses the color red.
+
+Result:
+The wild card is placed on top of the discard pile.
+The current color in play is now red.
+The turn moves to Bot 1.
+Luisa has now 2 Cards.
+Her Cards are: blue 5 and green 3
+Bot 1: 1 Card: blue 2
+Bot 2: 1 Card: green 3
+Bot 3: 1 Card: blue 7
+
+
+3. Scenario = Missing Card, has to draw one Card
+
+Start:
+Liem Plays a Round Uno with one bot.
+Liem has the following Card.
+Green 3
+The bots has the following cards:
+Bot 1: 3 Cards: red 3, green 5, green 4
+It is Bot 1’s turn.
+The top card on the discard pile is a blue 2.
+Bot 1 has no blue cards and no card with number 2.
+Bot 1 does not have a wild card.
+the game runs counterclockwise
+
+Action:
+Bot 1 draws one card from the draw pile.
+The drawn card is a green 5, which also cannot be played.
+
+Result:
+Bot 1 ends its turn without playing.
+Bot 1 now has 4 Cards in it's hand.
+The turn moves to Bot Liem's turn.
